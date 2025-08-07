@@ -1,0 +1,8 @@
+Every week:
+  - Query Cosmos DB for records older than 90 days
+  - Save each record as JSON to Azure Blob Storage
+  - Delete record from Cosmos DB
+
+On read:
+  - Query Cosmos DB
+  - If not found, query Blob Storage
